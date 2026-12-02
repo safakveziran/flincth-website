@@ -6,23 +6,5 @@ minimum_os: "14.0"
 # US Mac App Store price, the one place it is set. Keep it a quoted string with
 # two decimals ("9.99", "12.00"); pages print it after a "$" and do sums with it.
 price: "9.99"
-# A limited-time App Store price, or nothing. _data/reader.yml can hold the
-# same block for Speed Reader Pro. While the build time falls between starts
-# and ends, the site shows the deal bar above every page's header, a deal
-# panel on the product's page, a line on its product card, a card on the home
-# page, its platform page and /discounts/, the Black Friday page, the sale
-# share image and the sale price in pricing.md, llms.txt and the JSON-LD
-# (_includes/sale-state.html, sale-any.html). sale.js also hides all of it in the
-# visitor's browser once ends passes, so the deal disappears on time even
-# without a new build. Set the same window in App Store Connect; delete the
-# block once the sale is over.
-#   price: sale price as a quoted two-decimal string, like price
-#   starts, ends: ISO 8601 times with an offset; ends is exclusive
-# The copy says "for a limited time" and never names the end date.
-sale:
-  name: "Black Friday"
-  price: "3.99"
-  starts: "2026-11-13T00:00:00-08:00"
-  # The end of December 1 in Pacific time, the last US storefront to roll over.
-  ends: "2026-12-02T00:00:00-08:00"
-  og_image: /assets/og-black-friday.png
+# A limited-time price goes in a sale block here (name, price, starts, ends,
+# og_image); README.md, "sale.js", describes it. None is running.
