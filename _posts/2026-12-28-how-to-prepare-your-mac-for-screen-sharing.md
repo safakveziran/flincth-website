@@ -2,6 +2,7 @@
 title: "How to prepare your Mac for screen sharing"
 description: "A practical Mac screen-sharing checklist: choose what to share, silence notifications, prepare a meeting layout, and return to your work afterward."
 product: workspace-manager
+medium_url: https://medium.com/@flincth/how-to-prepare-your-mac-for-screen-sharing-2cdee62a8d12
 og_image: /assets/mac-screen-sharing-layout.png
 og_image_alt: og_image_alt_mac_screen_sharing
 date: 2026-12-28T22:37:48+03:00
