@@ -3,6 +3,7 @@ title: "Mac window tiling vs. saved layouts: when is each useful?"
 seo_title: "Mac Window Tiling vs. Saved Layouts"
 description: "Compare free macOS tiling with manual window placement and saved setups. A repeatable desk-layout exercise to decide what works for your Mac."
 product: workspace-manager
+medium_url: "https://medium.com/@flincth/mac-window-tiling-vs-saved-layouts-when-is-each-useful-37e0909198ca"
 date: 2026-12-31T15:09:00+03:00
 ---
 
