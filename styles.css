@@ -642,3 +642,8 @@ html:has(.sale-bar){scroll-padding-top:90px}
 .comparison-illustration { margin-top: 32px; margin-bottom: 48px; }
 .comparison-illustration img { display: block; width: 100%; height: auto; border-radius: 24px; }
 .comparison-illustration figcaption { margin-top: 12px; color: #a5b3ca; font-size: 14px; line-height: 1.6; }
+
+/* Product-specific guidance and evidence cards. */
+.task-evidence .feature p { max-width: 65ch; }
+.task-evidence .feature p + p, .task-evidence .feature .text-link { margin-top: 18px; }
+.task-evidence .feature .text-link { max-width: fit-content; text-decoration: underline; text-underline-offset: 3px; }

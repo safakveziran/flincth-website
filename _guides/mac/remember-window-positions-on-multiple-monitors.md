@@ -4,7 +4,7 @@ seo_title: "Restore Mac Window Positions on Multiple Monitors"
 description: "Save a Mac window layout for your displays, then restore it on demand after reconnecting. Learn the setup steps, display matching and window limits."
 order: 7
 platform: mac
-updated: 2026-11-24
+updated: 2026-12-31
 ---
 
 **To restore a saved window arrangement after reconnecting your monitors, reconnect the same displays, wait until macOS detects them, then activate the matching setup in Flincth Workspace Manager.** It applies your saved layout when you ask; reconnecting alone does not trigger it.
@@ -43,6 +43,20 @@ Flincth requires a match with the setup’s saved displays. A missing saved disp
 
 Check the cable, dock, input and **System Settings → Displays**, then reconnect the expected screens. Do not try to squeeze a two-display setup onto the laptop alone. Create a separate *Laptop* setup for that arrangement, and activate the setup that matches your current screens.
 
+## A practical reconnect checklist
+
+| What happens | What to do |
+|---|---|
+| The setup is not in the menu | Confirm every expected display is detected, and that there are no extra screens. |
+| A window is still on the wrong desktop | Switch to the desktop containing the window; Flincth cannot move it across Spaces. |
+| The app is visible, but the window is missing | Open the required ordinary window and activate the setup again. |
+| A window refuses to fit | Leave full screen if necessary, enlarge its region and inspect the activation summary. |
+| You work away from the dock | Make a separate setup for the laptop-only display configuration. |
+
+The App Store image below shows the editor with app regions assigned on two displays. Make regions appropriate to your own displays rather than copying the pictured arrangement.
+
+<figure class="comparison-illustration"><img src="/assets/workspace-manager-store-layout.png" alt="Workspace Manager App Store image showing the layout editor with Xcode and Terminal on one display and three apps assigned to a second display." width="1280" height="800" loading="lazy"><figcaption>Flincth App Store artwork showing its layout editor, not a demonstration of automatic restoration on reconnection.</figcaption></figure>
+
 See [Layouts for Two Displays or an Ultrawide Monitor](/guides/mac/layouts-for-two-displays-and-ultrawide-monitors).
 
 ## Limits to check before relying on a layout
@@ -61,3 +75,4 @@ See [Layouts for Two Displays or an Ultrawide Monitor](/guides/mac/layouts-for-t
 
 - [Restore your previous arrangement with Not Flincth](/guides/mac/restore-your-desk-with-not-flincth)
 - [Example setups for coding, writing and meetings](/guides/mac/example-setups-for-coding-writing-and-meetings)
+- [When to use window tiling or save a Mac layout](/blog/mac-window-tiling-vs-saved-layouts)

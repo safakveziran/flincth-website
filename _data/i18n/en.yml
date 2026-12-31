@@ -318,8 +318,18 @@ extension_chrome:
   keys_a: Give each workspace its own shortcut when you create or edit it; those work while the Flincth tab is focused. Four more reach a workspace from anywhere in Chrome, even while you are typing in a pane. Choose which workspace each one opens in Flincth’s settings, and set their keys at chrome://extensions/shortcuts.
 
 extension_firefox:
-  title: "Flincth Split View for Firefox: Split Screen in One Tab"
-  description: "Split one Firefox tab into up to eight panes. Save workspaces, present one pane at a time and open local files with Flincth Split View."
+  title: "Firefox Split View: Shortcuts and Multi-Pane Workspaces"
+  description: "Use Firefox’s native split-screen shortcut, or arrange up to eight panes in saved workspaces with the free Flincth Split View extension."
+  hero_title: "Firefox split screen. <span>More than two panes.</span>"
+  hero_copy: "Firefox has a built-in two-tab Split View. Flincth Split View is a separate free extension for saving multi-pane layouts of up to eight sites or local documents in one tab."
+  native_title: "The Firefox split-screen shortcut"
+  native_intro: "On Firefox 149 and later, hold Alt (Option on Mac) in the current tab and click another tab to split them side by side. Alternatively, right-click a tab and choose Add Split View. Drag the centre divider to adjust the width."
+  native_limit: "Native Split View is a good fit when you only need two tabs. Firefox can restore those pairs with the window when its previous-session setting is enabled; it does not provide a three-pane layout."
+  native_source: "Firefox Help: Split View"
+  saved_title: "Switch a saved layout with a shortcut"
+  saved_copy: "Use Flincth for three or more panes, horizontal or vertical arrangements, or recurring named layouts. Slots 1 and 2 start with Command-Shift-1/2 on Mac or Ctrl-Shift-1/2 on Windows and Linux, unless Firefox leaves a key unassigned because of a conflict. Configure the slots in Flincth Settings and edit the keys in about:addons → Manage Extension Shortcuts."
+  shortcut_guide: "Set your Flincth shortcuts"
+  multipane_guide: "Build a three-pane or larger layout"
   name: Firefox
   label: Flincth Split View for Firefox
   status: Available on Firefox Add-ons
