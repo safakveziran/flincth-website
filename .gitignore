@@ -3,3 +3,8 @@ _site/
 .bundle/
 vendor/
 Gemfile.lock
+
+# Ephemeral CI credential files
+gha-creds-*.json
+.firebase/
+firebase-debug.log

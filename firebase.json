@@ -1,0 +1,8 @@
+{
+  "hosting": {
+    "site": "flincth-website",
+    "public": "_site",
+    "ignore": ["firebase.json", "**/.*", "**/node_modules/**", "CNAME"],
+    "cleanUrls": true
+  }
+}

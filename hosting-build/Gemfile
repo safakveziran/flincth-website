@@ -1,0 +1,16 @@
+source "https://rubygems.org"
+
+# Same Jekyll and plugin versions as GitHub Pages.
+gem "github-pages", group: :jekyll_plugins
+
+gem "csv"
+gem "webrick"
+
+gem "bigdecimal"
+gem "base64"
+gem "ostruct"
+gem "abbrev"
+gem "mutex_m"
+gem "logger"
+gem "benchmark"
+gem "rdoc"

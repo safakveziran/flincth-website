@@ -61,6 +61,9 @@ exclude:
   - DESIGN.md
   - tests
   - launch-email-worker
+  - hosting-build
+  - firebase.json
+  - firebase.preview.json
 
 # Old light-theme version; kept in the repository but not published.
   - Flincth-Website

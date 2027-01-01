@@ -8,6 +8,10 @@ name: IndexNow
 
 on:
   page_build:          # fires when GitHub Pages finishes publishing main
+  workflow_run:
+    workflows: [Firebase Hosting]
+    types: [completed]
+    branches: [main]
   workflow_dispatch:   # run by hand from the Actions tab
     inputs:
       all:
@@ -24,6 +28,10 @@ concurrency:
 
 jobs:
   submit:
+    if: >-
+      github.event_name == 'workflow_dispatch' ||
+      (github.event_name == 'page_build' && vars.FIREBASE_DOMAIN_CONNECTED != 'true') ||
+      (github.event_name == 'workflow_run' && github.event.workflow_run.conclusion == 'success' && vars.FIREBASE_DOMAIN_CONNECTED == 'true' && vars.FIREBASE_LIVE_ENABLED == 'true')
     runs-on: ubuntu-latest
     steps:
       - name: Submit changed URLs to IndexNow

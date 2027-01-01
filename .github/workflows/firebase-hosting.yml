@@ -1,0 +1,50 @@
+name: Firebase Hosting
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+  id-token: write
+concurrency:
+  group: firebase-hosting
+  cancel-in-progress: false
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: '4.0'
+          bundler: '4.1.0'
+          bundler-cache: true
+          working-directory: hosting-build
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Build Jekyll website
+        env:
+          BUNDLE_GEMFILE: ${{ github.workspace }}/hosting-build/Gemfile
+          RUBYOPT: -r${{ github.workspace }}/hosting-build/ruby-compat.rb
+          JEKYLL_ENV: production
+          PAGES_REPO_NWO: ${{ github.repository }}
+        run: |
+          bundle exec jekyll build --destination _site
+          node --test tests/notifications.test.cjs
+          python3 hosting-build/check_build.py _site
+      - name: Install Firebase CLI
+        run: npm install --global firebase-tools@14.27.0
+      - name: Authenticate to isolated Hosting project
+        uses: google-github-actions/auth@v3
+        with:
+          workload_identity_provider: projects/966671709809/locations/global/workloadIdentityPools/github-deploy/providers/github
+          service_account: website-deployer@flincth-website.iam.gserviceaccount.com
+          project_id: flincth-website
+      - name: Publish non-indexed preview during migration
+        if: vars.FIREBASE_LIVE_ENABLED != 'true'
+        run: firebase hosting:channel:deploy migration-ci --config firebase.preview.json --project flincth-website --expires 7d --no-authorized-domains --non-interactive
+      - name: Publish production website
+        if: vars.FIREBASE_LIVE_ENABLED == 'true'
+        run: firebase deploy --only hosting --config firebase.json --project flincth-website --non-interactive
